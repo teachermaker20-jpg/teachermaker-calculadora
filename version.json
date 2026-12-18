@@ -1,11 +1,12 @@
 {
-  "version": "1.2.0",
-  "archivo": "TeacherMaker-Setup-1.2.0.exe",
-  "sha256": "2e642d9965ce9db90bce5848e9cfda463a396a6f4e038ccb1f83797a36a2f10e",
+  "version": "1.3.0",
+  "archivo": "TeacherMaker-Setup-1.3.0.exe",
+  "sha256": "6012f5c767282d6a164865591032e68c85ab5e3a08fd47b34203146fe739e02b",
   "novedades": [
-    "Avisa cuando hay una versión nueva y se actualiza con un botón.",
-    "Los archivos muy pesados se leen hasta 5 veces más rápido y muestran el avance.",
-    "Quitar o cambiar el archivo corta la lectura en el momento.",
-    "Si Bambu Studio no acepta los ajustes de una placa, explica por qué y lamina las demás."
+    "Preparar la cama: la llena con todas las copias que entren, o con la cantidad que elijas, sin que se encimen las piezas. También podés achicar el objeto.",
+    "Botón Imprimir: abre la cama en Bambu Studio, ya laminada, para elegir los colores e imprimir.",
+    "Presupuestos para clientes con tu marca, descuento y multiplicador, en PDF, PNG o JPG.",
+    "Fotos: rueda para acercar la pieza, y retoque con fondos, brillo, filtros y viñeta.",
+    "Al actualizar ya no vuelve a preguntar por el ícono del escritorio."
   ]
 }
