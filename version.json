@@ -1,12 +1,6 @@
 {
-  "version": "1.3.0",
-  "archivo": "TeacherMaker-Setup-1.3.0.exe",
-  "sha256": "6012f5c767282d6a164865591032e68c85ab5e3a08fd47b34203146fe739e02b",
-  "novedades": [
-    "Preparar la cama: la llena con todas las copias que entren, o con la cantidad que elijas, sin que se encimen las piezas. También podés achicar el objeto.",
-    "Botón Imprimir: abre la cama en Bambu Studio, ya laminada, para elegir los colores e imprimir.",
-    "Presupuestos para clientes con tu marca, descuento y multiplicador, en PDF, PNG o JPG.",
-    "Fotos: rueda para acercar la pieza, y retoque con fondos, brillo, filtros y viñeta.",
-    "Al actualizar ya no vuelve a preguntar por el ícono del escritorio."
-  ]
+  "version": "1.3.1",
+  "archivo": "TeacherMaker-Setup-1.3.1.exe",
+  "sha256": "9ff995225cb862b014de522b8b09b34474a213347ced793d03ca376b0ae57b4e",
+  "novedades": []
 }
