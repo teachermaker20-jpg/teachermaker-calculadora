@@ -1,0 +1,11 @@
+{
+  "version": "1.2.0",
+  "archivo": "TeacherMaker-Setup-1.2.0.exe",
+  "sha256": "2e642d9965ce9db90bce5848e9cfda463a396a6f4e038ccb1f83797a36a2f10e",
+  "novedades": [
+    "Avisa cuando hay una versión nueva y se actualiza con un botón.",
+    "Los archivos muy pesados se leen hasta 5 veces más rápido y muestran el avance.",
+    "Quitar o cambiar el archivo corta la lectura en el momento.",
+    "Si Bambu Studio no acepta los ajustes de una placa, explica por qué y lamina las demás."
+  ]
+}
