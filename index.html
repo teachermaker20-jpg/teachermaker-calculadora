@@ -469,7 +469,7 @@ fetch('https://raw.githubusercontent.com/teachermaker20-jpg/teachermaker-calcula
   const url='https://github.com/teachermaker20-jpg/teachermaker-calculadora/raw/main/'+v.archivo;
   $$('[data-dl]').forEach(a=>a.href=url);
   $$('[data-ver]').forEach(e=>e.textContent=v.version);
-  renderNews(v.version);$$('#news .reveal,#newsOld .reveal').forEach(el=>io.observe(el));
+  renderNews(v.version);$$('#news .reveal,#newsOld .reveal').forEach(el=>el.classList.add('in'));
   const lista=(Array.isArray(v.cambios)&&v.cambios.length)?v.cambios:v.novedades;
   if(Array.isArray(lista)&&lista.length){
     $('#latestV').textContent=v.version;
