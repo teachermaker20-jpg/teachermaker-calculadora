@@ -139,6 +139,14 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 
 /* sections */
 section{padding-block:clamp(64px,8vw,120px)}
+.priv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:center}
+.priv dl{display:grid;gap:0;margin:0;border-top:1px solid var(--line)}
+.priv dl>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.priv dt{font-weight:600}.priv dd{margin:0;color:var(--mut)}
+.midcta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:26px 30px;border-radius:18px;border:1px solid color-mix(in srgb,var(--ac) 45%,var(--line));background:color-mix(in srgb,var(--ac) 7%,var(--bg2))}
+.midcta p{margin:0;font-size:20px;font-weight:600;max-width:560px}
+.midcta .acts{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:760px){.priv{grid-template-columns:1fr;gap:24px}.priv dl>div{grid-template-columns:1fr;gap:4px}.midcta{padding:22px}}
 .head{display:flex;flex-direction:column;gap:14px;max-width:760px;margin-bottom:44px}
 .head p{font-size:18px;color:var(--mut)}
 .reveal{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
@@ -392,10 +400,33 @@ footer{border-top:1px solid var(--line)}
   </div>
 </section>
 
+<section style="padding-block:0 8px">
+  <div class="wrap">
+    <div class="midcta reveal">
+      <p>Probala con una pieza que ya vendés y compará con el precio que tenés publicado.</p>
+      <div class="acts"><a class="btn pri" data-dl href="https://github.com/teachermaker20-jpg/teachermaker-calculadora">Descargar <span data-ver>1.5.0</span></a><a class="btn sec" href="#asi-se-ve">Ver la calculadora</a></div>
+    </div>
+  </div>
+</section>
+
 <section>
   <div class="wrap">
     <div class="head reveal"><h2>Lista en tres pasos</h2></div>
     <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section id="privacidad">
+  <div class="wrap priv">
+    <div class="reveal">
+      <h2>Tus costos no salen de tu compu</h2>
+      <p class="mut" style="margin-top:14px">Tus tarifas, márgenes y productos son parte de tu negocio. La calculadora los guarda en tu PC y no los manda a ningún servidor.</p>
+    </div>
+    <dl class="reveal">
+      <div><dt>Sin cuenta</dt><dd>La instalás y la usás. No pide mail ni registro.</dd></div>
+      <div><dt>Sin internet</dt><dd>Calcula y lamina sin conexión. Solo se conecta para buscar actualizaciones.</dd></div>
+      <div><dt>Tus datos, tuyos</dt><dd>Quedan en la carpeta de datos de TeacherMaker y se conservan al actualizar.</dd></div>
+    </dl>
   </div>
 </section>
 
