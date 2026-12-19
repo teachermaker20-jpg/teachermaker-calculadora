@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Descargar TeacherMaker</title>
+<title>Calculadora de costos de impresión 3D para Mercado Libre | TeacherMaker</title>
 <meta name="claude:search" content="Versión de prueba de la página de descarga de la Calculadora TeacherMaker, un programa para Windows que calcula costos y precios de impresiones 3D para la web y Mercado Libre y genera fotos de producto. Landing oscura con animaciones, novedades que se leen solas de la última versión y preguntas frecuentes.">
 <meta name="theme-color" content="#111317">
 <meta property="og:type" content="website">
@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://teachermaker20-jpg.github.io/teachermaker-calculadora/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff6b2c'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%2316181d'%3ETM%3C/text%3E%3C/svg%3E">
-<meta name="description" content="Calculadora TeacherMaker: costo real de cada impresión 3D, precio para tu web y para Mercado Libre, y fotos de producto. Para Windows.">
+<meta name="description" content="Calculá el costo real de cada impresión 3D y a cuánto venderla en tu web y en Mercado Libre, con comisión, cargo por unidad e impuestos. Fotos de producto incluidas. Para Windows y Bambu Studio.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Calculadora TeacherMaker","operatingSystem":"Windows","applicationCategory":"BusinessApplication","inLanguage":"es-AR","url":"https://teachermaker20-jpg.github.io/teachermaker-calculadora/","image":"https://teachermaker20-jpg.github.io/teachermaker-calculadora/og.png","description":"Calcula el costo real de cada impresión 3D y su precio para tu web y para Mercado Libre, con comisiones y cargos incluidos, y genera fotos de producto."}</script>
 <link rel="canonical" href="https://teachermaker20-jpg.github.io/teachermaker-calculadora/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -85,6 +85,15 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ac);outline-offset:
 .osnote button{font:inherit;color:var(--ac2);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;min-height:24px}
 #planes[hidden]{display:none}
 .price{font:700 40px "Space Grotesk";margin:-6px 0 18px}.price small{font:500 15px Inter;color:var(--mut)}
+summary:focus-visible,input:focus-visible{outline:3px solid var(--ac);outline-offset:3px;border-radius:6px}
+.fact b{font-size:24px!important;line-height:1.15}
+.feat h3{font-size:19px}
+.btn:active{transform:translateY(1px)}
+.links a:not(.btn){border-radius:8px}.links a:not(.btn):hover{background:var(--bg2)}
+.faq details{transition:border-color .2s}.faq details[open]{border-color:color-mix(in srgb,var(--ac) 45%,var(--line))}
+.faq summary:hover{color:var(--ac2)}
+.frame{transition:transform .4s}.frame:hover{transform:translateY(-4px)}
+section+section{border-top:1px solid color-mix(in srgb,var(--line) 50%,transparent)}
 /* nav */
 nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;flex-wrap:wrap}
@@ -305,10 +314,10 @@ footer{border-top:1px solid var(--line)}
         <p>La calculadora lamina tu archivo con Bambu Studio y suma lo que una planilla se olvida: luz, desgaste de repuestos, margen de error, insumos y embalaje. Después descuenta comisiones y cargos de Mercado Libre para darte el precio justo.</p>
       </div>
       <div class="facts">
-        <div class="fact"><b>2</b><span>publicaciones de Mercado Libre: Clásica y Premium</span></div>
+        <div class="fact"><b>Clásica y Premium</b><span>los dos tipos de publicación de Mercado Libre, lado a lado</span></div>
         <div class="fact"><b>1200 px</b><span>fotos cuadradas, el tamaño que pide Mercado Libre</span></div>
         <div class="fact"><b>.3mf · .stl</b><span>los archivos que ya usás con Bambu Studio</span></div>
-        <div class="fact"><b>Local</b><span>funciona en tu PC, sin cuentas ni suscripciones</span></div>
+        <div class="fact"><b>Sin internet</b><span>funciona en tu PC, sin cuentas ni suscripciones</span></div>
       </div>
     </div>
   </div>
@@ -398,6 +407,9 @@ footer{border-top:1px solid var(--line)}
       <details><summary>¿Dónde quedan mis datos y precios?</summary><p>En tu compu, en la carpeta de datos de TeacherMaker. No se suben a ningún lado ni hace falta crear una cuenta.</p></details>
       <details><summary>¿Necesito Bambu Studio y Blender?</summary><p>No para empezar. Sin Bambu Studio la calculadora estima gramos y tiempo. Con Bambu Studio lamina y te da los valores exactos. Blender solo hace falta para generar las fotos de producto.</p></details>
       <details><summary>Windows me muestra un aviso al instalar, ¿es normal?</summary><p>Si aparece "Windows protegió tu PC", tocá "Más información" y después "Ejecutar de todas formas". Ese aviso sale con programas nuevos que todavía no tienen firma digital.</p></details>
+      <details><summary>¿Funciona con impresoras que no son Bambu Lab?</summary><p>Para leer gramos y tiempos exactos usa Bambu Studio. Con un .stl o un .3mf sin laminar igual te da una estimación, y siempre podés cargar gramos y horas a mano.</p></details>
+      <details><summary>¿Los precios de Mercado Libre están actualizados?</summary><p>La calculadora usa las comisiones, el cargo por unidad y los impuestos de Mercado Libre Argentina, y podés editar cada valor. Si Mercado Libre cambia sus tarifas, se corrigen en una actualización o a mano desde tus datos.</p></details>
+      <details><summary>¿Puedo usarla en más de una compu?</summary><p>Sí. Instalala en cada compu y cargá tus datos en cada una.</p></details>
       <details><summary>¿Funciona sin internet?</summary><p>Sí. Solo usa internet para buscar actualizaciones.</p></details>
     </div>
   </div>
