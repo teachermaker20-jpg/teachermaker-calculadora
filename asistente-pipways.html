@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Pipways avisos de tienda</title>
+<style>
+body{margin:0;background:#16181D;color:#ECEDEF;font:17px/1.6 system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:48px 20px}
+h1{font-size:32px;line-height:1.2;margin:0 0 12px}
+h2{font-size:20px;margin:36px 0 8px;color:#FF8A57}
+p,li{color:#C9CCD2}
+.chat{background:#22252C;border-radius:14px;padding:16px 18px;margin:12px 0;color:#ECEDEF}
+.chat small{display:block;color:#9BA0AA;margin-bottom:4px}
+.listo{border:2px solid #3DDC97;border-radius:14px;padding:16px 18px;margin-bottom:32px}
+footer{margin-top:48px;font-size:14px;color:#9BA0AA}
+</style>
+</head>
+<body>
+<main>
+<div class="listo" id="listo" hidden><strong>Ya autorizaste la cuenta.</strong><br>Copiá la dirección completa de la barra del navegador y pegala en la ventana de PowerShell. No la compartas con nadie.</div>
+<h1>Pipways avisos de tienda</h1>
+<p>Asistente de uso personal para las tiendas de Mercado Libre de su propio dueño. Corre en su computadora y le avisa por Telegram cuando entra una venta o una pregunta. No se ofrece a terceros.</p>
+<h2>Qué hace</h2>
+<ul>
+<li>Avisa las ventas y preguntas nuevas de cada cuenta.</li>
+<li>Muestra el total vendido por cuenta y la suma de todas.</li>
+<li>Propone un borrador de respuesta. Se publica solo si el dueño toca <strong>Publicar</strong>.</li>
+</ul>
+<h2>Cómo se ve</h2>
+<p>Ejemplo con datos inventados:</p>
+<div class="chat"><small>Tienda de ejemplo · Pregunta nueva</small>«¿Tenés en color negro?»<br><br>Borrador: «¡Hola! Sí, tenemos en negro.»<br><br>[Publicar] [Editar] [Descartar]</div>
+<div class="chat"><small>Tienda de ejemplo · Venta nueva</small>1 × Maceta de ejemplo</div>
+<h2>Permisos y datos</h2>
+<ul>
+<li>Lee ventas, preguntas y publicaciones de las cuentas que autoriza el dueño.</li>
+<li>Escribe únicamente respuestas a preguntas, con aprobación previa.</li>
+<li>Las claves de acceso se guardan cifradas en la computadora del dueño.</li>
+</ul>
+<footer>Proyecto independiente, sin relación con Mercado Libre.</footer>
+</main>
+<script>if(new URLSearchParams(location.search).has('code'))document.getElementById('listo').hidden=false</script>
+</body>
+</html>
