@@ -1,14 +1,17 @@
 {
-  "version": "1.5.1",
-  "archivo": "TeacherMaker-Setup-1.5.1.exe",
-  "sha256": "d88a26552f81cc632b20a164dbcee3088d04a86827f835798351dcbd44ad7054",
+  "version": "1.5.2",
+  "archivo": "TeacherMaker-Setup-1.5.2.exe",
+  "sha256": "b889ea60d5b921cdb8d2ae7804895325b8a7235f017b433bbb06f74f8d7b475f",
   "novedades": [],
   "cambios": [
-    "Abre más rápido: la ventana aparece enseguida y la calculadora queda lista en la mitad de tiempo.",
-    "Un archivo que ya abriste otro día se lee al instante, aunque sea pesado.",
-    "Si un archivo está dañado o cortado, el aviso dice en castellano qué pasó y qué hacer.",
-    "Galería: todas las fotos, placas y videos que ya generaste, con un carrusel para elegirlas, bajarlas o usarlas en la publicación.",
-    "Carpetas en los laminados guardados, para juntar las partes de un mismo proyecto.",
-    "Elegís el largo del video, hasta 35 segundos: más largo, gira más lento."
-  ]
+    "Corrección importante: un STL convertido a 3MF podía llevar el cabezal fuera de la cama de la A1 mini. Si convertiste STL con la 1.5.0 o la 1.5.1, no imprimas esos laminados: volvé a laminarlos.",
+    "Tu impresora siempre a la vista, arriba. Si un archivo viene para otra, no se lamina hasta que toques «Adaptar a tu impresora y laminar».",
+    "Lo laminado dice «Comprobado para tu A1 mini» cuando está bien. Un laminado viejo que no sirve tiene el botón «Laminar para A1 mini» y queda arreglado en la misma ficha.",
+    "Antes de imprimir se revisa el archivo laminado: si es para otra impresora o algún movimiento se sale de la tuya, no deja imprimir y te explica por qué.",
+    "Si una versión tiene una falla grave, la calculadora te pide actualizar antes de seguir.",
+    "La ventana muestra la versión. Si abrís otra copia mientras hay una abierta, te avisa cuál está abierta.",
+    "Si abrís un laminado que no es para tu impresora, te avisa al abrirlo y lo lamina de nuevo con la pieza original. Mientras trabaja, se ve una barra verde."
+  ],
+  "minima": "1.5.2",
+  "motivo": "Las versiones anteriores podían mandar el cabezal fuera de la cama al convertir un STL y dañar la impresora. Esta versión lo corrige y revisa cada archivo antes de imprimir."
 }
