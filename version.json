@@ -1,16 +1,12 @@
 {
-  "version": "1.5.2",
-  "archivo": "TeacherMaker-Setup-1.5.2.exe",
-  "sha256": "b889ea60d5b921cdb8d2ae7804895325b8a7235f017b433bbb06f74f8d7b475f",
+  "version": "1.5.3",
+  "archivo": "TeacherMaker-Setup-1.5.3.exe",
+  "sha256": "363438eaa75bd7a934a63c2e7c0da9e3cc3f2f4f1c17179e114c52e913e6a53d",
   "novedades": [],
   "cambios": [
-    "Corrección importante: un STL convertido a 3MF podía llevar el cabezal fuera de la cama de la A1 mini. Si convertiste STL con la 1.5.0 o la 1.5.1, no imprimas esos laminados: volvé a laminarlos.",
-    "Tu impresora siempre a la vista, arriba. Si un archivo viene para otra, no se lamina hasta que toques «Adaptar a tu impresora y laminar».",
-    "Lo laminado dice «Comprobado para tu A1 mini» cuando está bien. Un laminado viejo que no sirve tiene el botón «Laminar para A1 mini» y queda arreglado en la misma ficha.",
-    "Antes de imprimir se revisa el archivo laminado: si es para otra impresora o algún movimiento se sale de la tuya, no deja imprimir y te explica por qué.",
-    "Si una versión tiene una falla grave, la calculadora te pide actualizar antes de seguir.",
-    "La ventana muestra la versión. Si abrís otra copia mientras hay una abierta, te avisa cuál está abierta.",
-    "Si abrís un laminado que no es para tu impresora, te avisa al abrirlo y lo lamina de nuevo con la pieza original. Mientras trabaja, se ve una barra verde."
+    "Nueva sección **Stock**: contá cuántas piezas sueltas tenés de cada parte, mirando la figura en 3D, y la calculadora te dice cuántas figuras enteras podés armar y qué te falta imprimir. Arranca «sin contar», escribís el número y se guarda solo, con historial.",
+    "**Mover y quitar copias** en la cama: una cama guardada ahora se abre tal como la dejaste, lista para mover o quitar copias. Después de laminar ya no marca choques que no existen.",
+    "Si abrís un laminado (.gcode.3mf), la Cama te explica que ya no se puede mover y te ofrece abrir la pieza original."
   ],
   "minima": "1.5.2",
   "motivo": "Las versiones anteriores podían mandar el cabezal fuera de la cama al convertir un STL y dañar la impresora. Esta versión lo corrige y revisa cada archivo antes de imprimir."
