@@ -1,15 +1,14 @@
 {
-  "version": "1.5.8",
-  "archivo": "TeacherMaker-Setup-1.5.8.exe",
-  "sha256": "1c6dcbdcc33211b1fd8b35ede990e08ff3d95f6812d0b17ead49cf0f3ca57ae2",
+  "version": "1.6.0",
+  "archivo": "TeacherMaker-Setup-1.6.0.exe",
+  "sha256": "4e87ed40155a510972d82c68cc98c5a5a2ad54258250728392c3f373e47981f1",
   "novedades": [],
   "cambios": [
-    "**Stock con padre y herencia**: al lado de cada modelo tenés «Padre» y «Hereda». Los que heredan usan las articulaciones del padre. Si no hay padre, comparten un stock común.",
-    "**Figuras terminadas descuenta**: con + armás una y bajan a la vez la carcasa del modelo y las articulaciones. Si falta algo, no suma y te dice qué. Con − sale una sin devolver piezas, y las dos se pueden deshacer.",
-    "Las piezas que se llaman «Articulación» pasan a «Por dentro». En Elegir piezas podés marcar cuáles son.",
-    "**Elegí la pieza**: todas las piezas muestran su imagen, aunque el archivo no la traiga, y las copias iguales van juntas en un solo botón.",
-    "Al abrir una cama guardada, la pieza elegida es siempre la que se copió en esa cama.",
-    "Las piezas con partes de distinto color se ven con sus colores en la cama y en las fotos."
+    "**Mercado Libre en Ventas**: si usás Jarvis en la misma PC, ves tus publicaciones con lo vendido, las visitas, lo que se quedó Mercado Libre y lo que te quedó. Se elige la cuenta y el período. Sin Jarvis, Ventas sigue igual.",
+    "**El esqueleto se arma solo**: si cargás las articulaciones y ya tenés un muñeco con el mismo esqueleto, tocás «Armarlo solo» y van todas a su lugar.",
+    "Al armar, una pieza que no se sabe dónde va queda donde la soltaste. Los lugares posibles los ves con un botón, y ninguno atraviesa a otra pieza.",
+    "Un producto de solo articulaciones muestra la figura apenas lo abrís, y puede ser padre.",
+    "La barra de abajo ya no tapa los botones de Stock, y al arrastrar no se marcan los textos."
   ],
   "minima": "1.5.2",
   "motivo": "Las versiones anteriores podían mandar el cabezal fuera de la cama al convertir un STL y dañar la impresora. Esta versión lo corrige y revisa cada archivo antes de imprimir."
