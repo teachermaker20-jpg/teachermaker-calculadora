@@ -1,13 +1,15 @@
 {
-  "version": "1.5.6",
-  "archivo": "TeacherMaker-Setup-1.5.6.exe",
-  "sha256": "1a3063c911799ff5e78b320f48fe26ab52e63491c56dca29c1ba197cf36e4838",
+  "version": "1.5.8",
+  "archivo": "TeacherMaker-Setup-1.5.8.exe",
+  "sha256": "1c6dcbdcc33211b1fd8b35ede990e08ff3d95f6812d0b17ead49cf0f3ca57ae2",
   "novedades": [],
   "cambios": [
-    "**Ventas**: cuando traés la planilla de Mercado Libre, las ventas que tenían los cargos calculados pasan a tener los reales.",
-    "**Elegí la pieza por cama**: en Preparar la cama primero tocás la cama y después la pieza, con la imagen de cada una. Los precios de abajo siguen a la cama elegida.",
-    "**Preparar la cama** abre mucho más rápido al cambiar de pieza en archivos grandes.",
-    "Los modificadores y huecos de un archivo ya no se ven como si fueran parte de la pieza ni suman gramos."
+    "**Stock con padre y herencia**: al lado de cada modelo tenés «Padre» y «Hereda». Los que heredan usan las articulaciones del padre. Si no hay padre, comparten un stock común.",
+    "**Figuras terminadas descuenta**: con + armás una y bajan a la vez la carcasa del modelo y las articulaciones. Si falta algo, no suma y te dice qué. Con − sale una sin devolver piezas, y las dos se pueden deshacer.",
+    "Las piezas que se llaman «Articulación» pasan a «Por dentro». En Elegir piezas podés marcar cuáles son.",
+    "**Elegí la pieza**: todas las piezas muestran su imagen, aunque el archivo no la traiga, y las copias iguales van juntas en un solo botón.",
+    "Al abrir una cama guardada, la pieza elegida es siempre la que se copió en esa cama.",
+    "Las piezas con partes de distinto color se ven con sus colores en la cama y en las fotos."
   ],
   "minima": "1.5.2",
   "motivo": "Las versiones anteriores podían mandar el cabezal fuera de la cama al convertir un STL y dañar la impresora. Esta versión lo corrige y revisa cada archivo antes de imprimir."
