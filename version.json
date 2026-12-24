@@ -1,19 +1,13 @@
 {
-  "version": "1.5.5",
-  "archivo": "TeacherMaker-Setup-1.5.5.exe",
-  "sha256": "a82a3af4a8edd6a4eea74d540d778db0b992e46553a8f4a78cc86e81fa24b46c",
+  "version": "1.5.6",
+  "archivo": "TeacherMaker-Setup-1.5.6.exe",
+  "sha256": "1a3063c911799ff5e78b320f48fe26ab52e63491c56dca29c1ba197cf36e4838",
   "novedades": [],
   "cambios": [
-    "**Agregar productos al Stock**: elegí el 3MF o STL de un muñeco y la calculadora separa sus piezas, junta las iguales y te las muestra. Les ponés nombre tocándolas en el dibujo, marcás cuáles usás y cuántas lleva cada figura, y confirmás una sola vez.",
-    "Los muñecos que se imprimen enteros se cuentan como una sola figura. Si un archivo trae la figura ya armada, se puede separar en piezas.",
-    "**Figuras terminadas**: contá las que ya armaste, aparte de las piezas sueltas.",
-    "**Las piezas se llaman igual que en Bambu Studio**: se usa el nombre que le pusiste a cada placa («Cabeza», «Articulaciones · Pecho») en todas las listas, en el Stock, en la galería y al guardar una cama.",
-    "**Armar el muñeco en 3D** (Stock): poné cada pieza en su lugar, movela y girala. La melliza del otro lado se ubica sola, las del medio se centran, se guarda en cada paso y podés seguir otro día. El conteo no cambia.",
-    "**Las piezas encajan solas**: soltá una cerca de su lugar y la calculadora la acomoda, con la melliza del otro lado. Si no está segura la deja en azul y te pregunta. El esqueleto de un muñeco que ya armaste lo reconoce solo, y las articulaciones quedan listas para girarlas.",
-    "Nueva sección **Ventas**: anotá tus ventas o traé la planilla que bajás de Mercado Libre, y mirá por mes cuánto vendiste, cuánto se llevaron los cargos, cuánto te costó y cuánto ganaste de verdad. Si sos monotributista, te avisa cuando te acercás al tope y cuando toca recategorizarse.",
-    "Nueva sección **Rollos**: cargá tus rollos y mirá cuántos gramos le quedan a cada uno. Al tocar Imprimir te pregunta cuál pusiste, avisa si no alcanza y lo descuenta.",
-    "**Subir precios** (Mis productos): te muestra los que quedaron por debajo de tu ganancia, o sube todos un porcentaje, con el precio nuevo redondeado y lo que te dejaría. Se puede deshacer.",
-    "Los nombres con acentos o ñ que venían rotos dentro del archivo («Morri├│n») ahora se leen bien."
+    "**Ventas**: cuando traés la planilla de Mercado Libre, las ventas que tenían los cargos calculados pasan a tener los reales.",
+    "**Elegí la pieza por cama**: en Preparar la cama primero tocás la cama y después la pieza, con la imagen de cada una. Los precios de abajo siguen a la cama elegida.",
+    "**Preparar la cama** abre mucho más rápido al cambiar de pieza en archivos grandes.",
+    "Los modificadores y huecos de un archivo ya no se ven como si fueran parte de la pieza ni suman gramos."
   ],
   "minima": "1.5.2",
   "motivo": "Las versiones anteriores podían mandar el cabezal fuera de la cama al convertir un STL y dañar la impresora. Esta versión lo corrige y revisa cada archivo antes de imprimir."
