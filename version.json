@@ -1,12 +1,19 @@
 {
-  "version": "1.5.3",
-  "archivo": "TeacherMaker-Setup-1.5.3.exe",
-  "sha256": "363438eaa75bd7a934a63c2e7c0da9e3cc3f2f4f1c17179e114c52e913e6a53d",
+  "version": "1.5.5",
+  "archivo": "TeacherMaker-Setup-1.5.5.exe",
+  "sha256": "a82a3af4a8edd6a4eea74d540d778db0b992e46553a8f4a78cc86e81fa24b46c",
   "novedades": [],
   "cambios": [
-    "Nueva sección **Stock**: contá cuántas piezas sueltas tenés de cada parte, mirando la figura en 3D, y la calculadora te dice cuántas figuras enteras podés armar y qué te falta imprimir. Arranca «sin contar», escribís el número y se guarda solo, con historial.",
-    "**Mover y quitar copias** en la cama: una cama guardada ahora se abre tal como la dejaste, lista para mover o quitar copias. Después de laminar ya no marca choques que no existen.",
-    "Si abrís un laminado (.gcode.3mf), la Cama te explica que ya no se puede mover y te ofrece abrir la pieza original."
+    "**Agregar productos al Stock**: elegí el 3MF o STL de un muñeco y la calculadora separa sus piezas, junta las iguales y te las muestra. Les ponés nombre tocándolas en el dibujo, marcás cuáles usás y cuántas lleva cada figura, y confirmás una sola vez.",
+    "Los muñecos que se imprimen enteros se cuentan como una sola figura. Si un archivo trae la figura ya armada, se puede separar en piezas.",
+    "**Figuras terminadas**: contá las que ya armaste, aparte de las piezas sueltas.",
+    "**Las piezas se llaman igual que en Bambu Studio**: se usa el nombre que le pusiste a cada placa («Cabeza», «Articulaciones · Pecho») en todas las listas, en el Stock, en la galería y al guardar una cama.",
+    "**Armar el muñeco en 3D** (Stock): poné cada pieza en su lugar, movela y girala. La melliza del otro lado se ubica sola, las del medio se centran, se guarda en cada paso y podés seguir otro día. El conteo no cambia.",
+    "**Las piezas encajan solas**: soltá una cerca de su lugar y la calculadora la acomoda, con la melliza del otro lado. Si no está segura la deja en azul y te pregunta. El esqueleto de un muñeco que ya armaste lo reconoce solo, y las articulaciones quedan listas para girarlas.",
+    "Nueva sección **Ventas**: anotá tus ventas o traé la planilla que bajás de Mercado Libre, y mirá por mes cuánto vendiste, cuánto se llevaron los cargos, cuánto te costó y cuánto ganaste de verdad. Si sos monotributista, te avisa cuando te acercás al tope y cuando toca recategorizarse.",
+    "Nueva sección **Rollos**: cargá tus rollos y mirá cuántos gramos le quedan a cada uno. Al tocar Imprimir te pregunta cuál pusiste, avisa si no alcanza y lo descuenta.",
+    "**Subir precios** (Mis productos): te muestra los que quedaron por debajo de tu ganancia, o sube todos un porcentaje, con el precio nuevo redondeado y lo que te dejaría. Se puede deshacer.",
+    "Los nombres con acentos o ñ que venían rotos dentro del archivo («Morri├│n») ahora se leen bien."
   ],
   "minima": "1.5.2",
   "motivo": "Las versiones anteriores podían mandar el cabezal fuera de la cama al convertir un STL y dañar la impresora. Esta versión lo corrige y revisa cada archivo antes de imprimir."
