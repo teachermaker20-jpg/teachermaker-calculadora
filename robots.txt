@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://teachermaker20-jpg.github.io/teachermaker-calculadora/sitemap.xml
