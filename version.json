@@ -1,14 +1,12 @@
 {
-  "version": "1.6.1",
-  "archivo": "TeacherMaker-Setup-1.6.1.exe",
-  "sha256": "2599ac4b343d1e593be19e581a7460a246d4a110dcbef5cb7090646eb50df115",
+  "version": "1.6.2",
+  "archivo": "TeacherMaker-Setup-1.6.2.exe",
+  "sha256": "bc1042ae2b7c5395ed59a1007d43bbdd3633f6174d5bc68476e53b3eb53083cf",
   "novedades": [],
   "cambios": [
-    "Textos más claros y formales en todo el programa.",
-    "La barra de arriba quedó más limpia: «Mis productos» está en la Biblioteca y «Restablecer valores», en Ajustes.",
-    "Stock usa los mismos botones, títulos y colores que el resto.",
-    "Las pantallas vacías explican qué falta y llevan a la Biblioteca.",
-    "Ventas anticipa la próxima función: conexión opcional con tu cuenta de Mercado Libre."
+    "**La ventana responde siempre desde el programa abierto**: si otra copia de la calculadora funciona en Docker, ya no interfiere con «Convertir a 3MF» ni con el resto de las funciones.",
+    "**Ganancia por publicación más precisa**: cuando varias ventas de Mercado Libre viajan en un mismo paquete, el costo del envío se reparte entre todas.",
+    "Los mensajes de error explican qué hacer."
   ],
   "minima": "1.5.2",
   "motivo": "Las versiones anteriores podían mandar el cabezal fuera de la cama al convertir un STL y dañar la impresora. Esta versión lo corrige y revisa cada archivo antes de imprimir."
